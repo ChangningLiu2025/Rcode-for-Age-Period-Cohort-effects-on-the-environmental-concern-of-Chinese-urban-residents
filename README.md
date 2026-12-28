@@ -6,6 +6,7 @@ Generate the following outputs:
 - CGSS2010 (插补前).csv
 - CGSS2021 (插补前).csv
 - combined_imp01.csv – combined_imp50.csv
+
 Required data:
 - CGSS2003.csv
 - CGSS2010.csv
@@ -21,6 +22,7 @@ Required data:
 
 【02_1 CNEP_SF2_SF3】
 Generate Supplementary Fig. 2 and Supplementary Fig. 3.
+
 Required data:
 - CGSS2003 (插补前).csv
 - CGSS2010 (插补前).csv
@@ -28,6 +30,7 @@ Required data:
 
 【02_2 CNEP_ST2_ST3】
 Generate Supplementary Table 2 and Supplementary Table 3.
+
 Required data:
 - CGSS2003 (插补前).csv
 - CGSS2010 (插补前).csv
@@ -35,6 +38,7 @@ Required data:
 
 【02_3 CNEP_SD5】
 Generate Supplementary Data File 5.
+
 Required data:
 - CGSS2003 (插补前).csv
 - CGSS2010 (插补前).csv
@@ -42,6 +46,7 @@ Required data:
 
 【02_4 CNEP_SF4】
 Generate Supplementary Fig. 4.
+
 Required data:
 - Supplementary Data File 5
 
@@ -55,5 +60,6 @@ Generate the following outputs:
 - Table 2
 - Figure 2
 - Supplementary Fig. 1
+
 Required data:
 - combined_imp01.csv–combined_imp50.csv
