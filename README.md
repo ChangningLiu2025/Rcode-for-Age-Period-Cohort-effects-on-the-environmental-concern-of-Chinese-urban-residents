@@ -14,8 +14,8 @@ Required data:
 （You can find the required data through this link：https://doi.org/10.6084/m9.figshare.29208467）
 
 【01 Figure 1】
-Generate the following outputs:
-Create Figure 1
+Generate the following outputs:Figure 1
+
 Required data:
 - CGSS2003 (插补前).csv
 - CGSS2010 (插补前).csv
