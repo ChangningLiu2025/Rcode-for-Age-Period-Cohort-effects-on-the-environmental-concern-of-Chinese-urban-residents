@@ -10,7 +10,7 @@
 # =============================================================================
 
 ###  Figure 1 ====
-setwd("D:\\博士阶段\\各类材料\\论文\\审稿中-2026-npj Environmental Social Sciences-APC\\数据\\插补前数据") 
+setwd("your path") 
 CGSS2003 <- read.csv('CGSS2003(插补前).csv') # The data removed before imputation in section 1.2.1
 CGSS2010 <- read.csv('CGSS2010(插补前).csv') # The data removed before imputation in section 1.2.2
 CGSS2021 <- read.csv('CGSS2021(插补前).csv') # The data removed before imputation in section 1.2.3
