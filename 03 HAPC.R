@@ -16,7 +16,7 @@
 
 # ---- # 0. Analysis settings ----
 
-ROOT <- 'D:\\博士阶段\\各类材料\\论文\\审稿中-2026-npj Environmental Social Sciences-APC\\一审\\3 修改工作\\新版代码' # Override if necessary: ROOT <- "D:/your/project"
+ROOT <- 'your path'
 
 INPUT_DIR <- file.path(ROOT, "paired_imputations")
 OUT <- file.path(ROOT, "APC_Submission_Outputs")
