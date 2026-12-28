@@ -12,7 +12,8 @@ Required data:
 - CGSS2003.csv
 - CGSS2010.csv
 - CGSS2021.csv
-You can find the required data through this link：https://doi.org/10.6084/m9.figshare.29208467
+
+You can find the required data through this link：https://doi.org/10.6084/m9.figshare.29208467 
 
 【01 Figure 1】
 
