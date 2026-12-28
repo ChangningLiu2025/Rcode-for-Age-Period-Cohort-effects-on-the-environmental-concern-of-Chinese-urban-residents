@@ -8,7 +8,7 @@
 # =============================================================================
 
 # 0. Setup -----------------------------------------------------------------
-DATA_DIR <- 'D:\\博士阶段\\各类材料\\论文\\审稿中-2026-npj Environmental Social Sciences-APC\\一审\\3 修改工作\\新版代码'
+DATA_DIR <- 'your path'
 EXCEL_FILE <- file.path(DATA_DIR,"Supplementary Data File 5.xlsx")
 FIG_DIR <- file.path(DATA_DIR,paste0("Loading_Figures_",format(Sys.time(),"%Y%m%d_%H%M%S")),"figures")
 
